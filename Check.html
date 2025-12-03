@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Page</title>
+    <link rel="stylesheet" href="./css/check.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>E-Shop</h1>
+    <div class="secure">
+        <span>🔒</span> Secure Checkout
+    </div>
+</header>
+
+<div class="container">
+
+    <h2 class="title">Checkout</h2>
+
+    <div class="layout">
+
+        <!-- LEFT SIDE -->
+        <div class="left">
+
+            <!-- Shipping Info -->
+            <h3>Shipping Information</h3>
+
+            <div class="grid">
+                <label>
+                    First Name
+                    <input type="text" placeholder="John">
+                </label>
+
+                <label>
+                    Last Name
+                    <input type="text" placeholder="Doe">
+                </label>
+
+                <label class="full">
+                    Address
+                    <input type="text" placeholder="123 Main Street">
+                </label>
+
+                <label>
+                    City
+                    <input type="text" placeholder="Anytown">
+                </label>
+
+                <label>
+                    Postal Code
+                    <input type="text" placeholder="12345">
+                </label>
+            </div>
+
+            <!-- Payment Info -->
+            <h3>Payment Details</h3>
+
+            <div class="grid">
+                <label class="full">
+                    Card Number
+                    <input type="text" placeholder="0000 0000 0000 0000">
+                </label>
+
+                <label>
+                    Expiry Date
+                    <input type="text" placeholder="MM / YY">
+                </label>
+
+                <label>
+                    CVV
+                    <input type="text" placeholder="123">
+                </label>
+            </div>
+
+        </div>
+        
+        <!-- RIGHT SIDE -->
+        <div class="right">
+
+            <h3>Order Summary</h3>
+
+            <div class="checkout-container">
+    
+    <div id="orderDetails"></div>
+</div>
+
+
+
+            
+            <button id="placeOrder">Place Order</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./js/check.js"></script>
+</body>
+</html>
